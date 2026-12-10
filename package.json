@@ -10,7 +10,7 @@
   },
   "description": "A browser-based interactive simulator for the Heathkit® ET-3400 Microprocessor Trainer.",
   "devDependencies": {
-    "eslint": "^8.56.0"
+    "eslint": "^10.16.0"
   },
   "funding":[
     {
